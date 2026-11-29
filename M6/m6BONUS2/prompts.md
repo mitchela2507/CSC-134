@@ -35,17 +35,23 @@
 
 ## Prompt 1
 **Prompt:** Write a C++ program in one file. Put prototypes at the top, main in the middle, and definitions at the bottom. It writes a 320 x 320 image to output.ppm in P3 format (header: P3, then 320 320, then 255). main has two nested for loops (y outer, x inner) that call void pixelColor(int x, int y, int &r, int &g, int &b) for each pixel and write the result. All color decisions are in pixelColor. For now, make every pixel dark purple (10, 10, 40). It must compile with g++ -std=c++17 -Wall -Wextra with zero warnings.
+
 **Result:** It compiled with zero warnings and printed "Wrote output.ppm (320 x 320)". output.png showed one solid dark purple square.
+
 **Next change:** Add the mansion scene from my design card, using my numbers and draw order.
 
 ## Prompt 2
 **Prompt:** Keep my Step 1 structure and draw the haunted mansion from my design card, using my numbers and draw order (gate, windows, door, tower and body, moon, fog, ground, sky).
+
 **Result:** It compiled with zero warnings. The image showed the moon upper right, a tower above the mansion, three lit windows, the gate, a flat fog band, and ground. It looked blocky and flat compared to my reference image.
+
 **Next change:** Make the fog fade, add a pointed tower roof and a moon glow so it feels closer to the reference.
 
 ## Prompt 3
 **Prompt:** Polish my Step 2 mansion: fade the fog, add a tower roof, moon glow, pointed gate tops, and bare trees, matching my design card. Keep the same structure and all color decisions in pixelColor.
+
 **Result:** It compiled with zero warnings and ran. The image showed a moon with a soft halo, a pointed tower roof, gate bars with small points, a bare tree on each side, and fog that fades in toward the bottom. The trees look more like thick poles than the reference.
+
 **Next change:** Stage 3: break it on purpose.
 
 ## Glitch prediction
@@ -57,7 +63,7 @@
 
 **Compared with my prediction:** I was right that integer division would break the sky color, but I expected a flat sky and a sudden change near the ground. Neither happened.
 
-**Why (from the AI):** y / GROUND_Y is 0 for every y below 260, so the red channel stayed at 10. Green and blue still faded normally, so the sky looked blue instead of purple.
+**Why:** y / GROUND_Y is 0 for every y below 260, so the red channel stayed at 10. Green and blue still faded normally, so the sky looked blue instead of purple.
 
 **What surprised me:** Breaking just one channel changed the whole mood of the picture. I actually like the dark blue sky more, probably because blue is my favorite color.
 
