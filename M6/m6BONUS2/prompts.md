@@ -54,8 +54,11 @@
 
 ## Glitch result
 **What happened:** The sky changed from a purple gradient to a blue gradient. The moon, mansion, trees, and gate looked normal.
+
 **Compared with my prediction:** I was right that integer division would break the sky color, but I expected a flat sky and a sudden change near the ground. Neither happened.
+
 **Why (from the AI):** y / GROUND_Y is 0 for every y below 260, so the red channel stayed at 10. Green and blue still faded normally, so the sky looked blue instead of purple.
+
 **What surprised me:** Breaking just one channel changed the whole mood of the picture. I actually like the dark blue sky more, probably because blue is my favorite color.
 
 ## Reflection
