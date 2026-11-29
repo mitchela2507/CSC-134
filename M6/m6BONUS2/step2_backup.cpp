@@ -1,4 +1,4 @@
-// AI help: Claude (Anthropic) - prompt: "Keep my Step 1 structure and draw a
+// AI help: Claude - prompt: "Keep my Step 1 structure and draw a
 // haunted mansion at night with a gate, windows, door, tower, moon, fog,
 // ground and sky gradient, using my numbers and draw order (first yes wins)."
 

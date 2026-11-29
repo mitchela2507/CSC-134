@@ -1,4 +1,4 @@
-// AI help: Claude (Anthropic) - prompt: "Write a C++ program in one file that
+// AI help: Claude - prompt: "Write a C++ program in one file that
 // writes a 320 x 320 P3 image to output.ppm using nested loops that call
 // pixelColor(x, y, r, g, b). Make every pixel dark purple (10, 10, 40)."
 

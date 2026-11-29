@@ -1,4 +1,4 @@
-// AI help: Claude (Anthropic) - prompt: "Polish my Step 2 mansion: fade the fog,
+// AI help: Claude - prompt: "Polish my Step 2 mansion: fade the fog,
 // add a tower roof, moon glow, pointed gate tops, and bare trees, matching my
 // design card. Keep the same structure and all color decisions in pixelColor."
 
