@@ -29,6 +29,8 @@ Saved hero.cpp, compiled and ran it, ran the private-data test, and checked
 that the HP stays between 0 and maxHp.
 
 ## What the AI did
-
+Wrote the Hero class code and explained how it connects to my Python game.
 
 ## Webtoy
+(Write one sentence about the Two Heroes, One Rule challenges once you finish
+them.)
