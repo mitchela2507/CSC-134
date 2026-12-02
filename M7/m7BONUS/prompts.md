@@ -1,0 +1,1 @@
+# prompts.md — M7BONUS Hero Class
